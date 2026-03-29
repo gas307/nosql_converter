@@ -1,0 +1,28 @@
+[
+    {
+        "id": 1,
+        "username": "jan_kowalski",
+        "email": "jan@example.com",
+        "posts": [
+            {
+                "title": "First Post",
+                "content": "Hello world from Jan!"
+            },
+            {
+                "title": "Second Post",
+                "content": "SQL is cool."
+            }
+        ]
+    },
+    {
+        "id": 2,
+        "username": "anna_nowak",
+        "email": "anna@example.com",
+        "posts": [
+            {
+                "title": "Anna Blog",
+                "content": "Welcome to my blog."
+            }
+        ]
+    }
+]
